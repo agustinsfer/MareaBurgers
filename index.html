@@ -1,0 +1,609 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smash burgers a puertas cerradas en Mar del Plata. Pedí por WhatsApp, delivery todos los días de 19 a 23:30.">
+  <meta name="theme-color" content="#0A0A0A">
+  <title>MAREA BURGERS | Smash Burger — Mar del Plata</title>
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@400;500;600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ==================== HEADER / NAV ==================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Marea Burgers - ir al inicio">
+        <span class="brand__logo-slot">
+          <img src="assets/img/mascota-logo-sticker.png" alt="" class="brand__logo-img" width="48" height="48" decoding="async">
+        </span>
+        <span class="brand__wordmark">
+          <span class="brand__name">MAREA</span>
+          <span class="brand__sub">BURGERS</span>
+        </span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#inicio"><span class="nav__num">01</span>Inicio</a></li>
+          <li class="nav__item"><a class="nav__link" href="#menu"><span class="nav__num">02</span>Menú</a></li>
+          <li class="nav__item" data-nav-especial style="display: none;"><a class="nav__link" href="#especial-semana"><span class="nav__num">03</span>Semana</a></li>
+          <!-- Promos ocultas temporalmente (reactivar quitando style="display:none" y el hidden de la sección) -->
+          <li class="nav__item" data-nav-promos style="display: none;"><a class="nav__link" href="#promociones"><span class="nav__num">03</span>Promos</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contacto"><span class="nav__num">04</span>Contacto</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero hacer un pedido.">
+          PEDIR POR WHATSAPP
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO / INICIO ==================== -->
+    <section class="hero" id="inicio">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1600&q=80"
+          alt="Hamburguesa smash de Marea Burgers"
+          class="hero__img"
+          fetchpriority="high"
+          decoding="async"
+          width="1600"
+          height="1067">
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__content container">
+        <p class="eyebrow hero__eyebrow">
+          <span class="eyebrow__line"></span>
+          <span class="eyebrow__text">SMASH BURGER — MAR DEL PLATA</span>
+        </p>
+
+        <h1 class="hero__title">
+          <span class="hero__title-line">MAREA</span>
+          <span class="hero__title-line hero__title-line--outline">BURGERS</span>
+        </h1>
+
+        <p class="hero__lead">
+          COCINAMOS A PUERTAS CERRADAS.<br>
+          <span class="hero__lead-muted">LA SMASH LLEGA A TU PUERTA.</span>
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero hacer un pedido.">
+            <span class="btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" focusable="false">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+            </span>
+            PEDIR POR WHATSAPP
+          </a>
+          <a class="btn btn--outline btn--lg" href="#menu">
+            VER MENÚ
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__side container" aria-hidden="true">
+        <span class="hero__side-text">01 / INICIO</span>
+      </div>
+
+      <a class="hero__scroll" href="#menu" aria-label="Bajar al menú">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-text">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- ==================== MARQUEE ==================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item">MAREA BURGERS</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">DELIVERY TODOS LOS DÍAS</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">MAR DEL PLATA</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">SMASH BURGER</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">MAREA BURGERS</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">DELIVERY TODOS LOS DÍAS</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">MAR DEL PLATA</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">SMASH BURGER</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">MAREA BURGERS</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">DELIVERY TODOS LOS DÍAS</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">MAR DEL PLATA</span>
+        <span class="marquee__sep">/</span>
+        <span class="marquee__item">SMASH BURGER</span>
+        <span class="marquee__sep">/</span>
+      </div>
+    </div>
+    <!-- ==================== MENU ==================== -->
+    <section class="section section--menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__head-left">
+            <p class="eyebrow">
+              <span class="eyebrow__line"></span>
+              <span class="eyebrow__text">02 / MENÚ</span>
+            </p>
+            <h2 class="section__title" id="menu-title">NUESTRAS<br><span class="text-outline">BURGERS</span></h2>
+          </div>
+        </div>
+
+        <div class="menu-grid">
+          <!-- ITEM 01 -->
+          <article class="menu-item">
+            <div class="menu-item__media">
+              <img
+                src="assets/img/cheeseburger.png"
+                alt="Cheeseburger de Marea Burgers"
+                class="menu-item__img"
+                loading="lazy"
+                decoding="async"
+                width="900"
+                height="1100">
+              <span class="menu-item__tag">01</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3 class="menu-item__name">CHEESEBURGER</h3>
+              </div>
+              <p class="menu-item__desc">Blend de 110 g, triple cheddar, salsa mil islas, pan de batata.</p>
+              <div class="menu-item__prices" aria-label="Precios Cheeseburger">
+                <span class="menu-item__price-item"><span>Simple</span>$9.100</span>
+                <span class="menu-item__price-item"><span>Doble</span>$12.600</span>
+                <span class="menu-item__price-item"><span>Triple</span>$16.100</span>
+                <span class="menu-item__price-item"><span>Cuádruple</span>$19.600</span>
+              </div>
+              <a class="menu-item__link js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero pedir una CHEESEBURGER.">
+                PEDIR ESTA
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- ITEM 02 -->
+          <article class="menu-item">
+            <div class="menu-item__media">
+              <img
+                src="assets/img/oklahoma.png"
+                alt="Burger Oklahoma de Marea Burgers"
+                class="menu-item__img"
+                loading="lazy"
+                decoding="async"
+                width="900"
+                height="1100">
+              <span class="menu-item__tag">02</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3 class="menu-item__name">OKLAHOMA</h3>
+              </div>
+              <p class="menu-item__desc">Blend de 110 g, cebolla grillada, pickles, triple cheddar, salsa mil islas, pan de batata.</p>
+              <div class="menu-item__prices" aria-label="Precios Oklahoma">
+                <span class="menu-item__price-item"><span>Simple</span>$9.900</span>
+                <span class="menu-item__price-item"><span>Doble</span>$13.400</span>
+                <span class="menu-item__price-item"><span>Triple</span>$16.900</span>
+              </div>
+              <a class="menu-item__link js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero pedir una OKLAHOMA.">
+                PEDIR ESTA
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- ITEM 03 -->
+          <article class="menu-item">
+            <div class="menu-item__media">
+              <img
+                src="assets/img/cheesebacon.png"
+                alt="Burger Cheddar &amp; Bacon de Marea Burgers"
+                class="menu-item__img"
+                loading="lazy"
+                decoding="async"
+                width="900"
+                height="1100">
+              <span class="menu-item__tag">03</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3 class="menu-item__name">CHEDDAR &amp; BACON</h3>
+              </div>
+              <p class="menu-item__desc">Blend de 110 g, triple cheddar, panceta, salsa mil islas, pan de batata.</p>
+              <div class="menu-item__prices" aria-label="Precios Cheddar y Bacon">
+                <span class="menu-item__price-item"><span>Simple</span>$10.500</span>
+                <span class="menu-item__price-item"><span>Doble</span>$14.000</span>
+                <span class="menu-item__price-item"><span>Triple</span>$17.500</span>
+              </div>
+              <a class="menu-item__link js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero pedir una CHEDDAR & BACON.">
+                PEDIR ESTA
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- ITEM 04 -->
+          <article class="menu-item">
+            <div class="menu-item__media">
+              <img
+                src="assets/img/la clasica.jpg"
+                alt="Burger La Clásica de Marea Burgers"
+                class="menu-item__img menu-item__img--clasica"
+                loading="lazy"
+                decoding="async"
+                width="900"
+                height="1100">
+              <span class="menu-item__tag">04</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3 class="menu-item__name">LA CLÁSICA</h3>
+              </div>
+              <p class="menu-item__desc">Blend de 110 g, queso tybo, jamón, lechuga, tomate, huevo, salsa mil islas, pan de batata.</p>
+              <div class="menu-item__prices" aria-label="Precios La Clásica">
+                <span class="menu-item__price-item"><span>Simple</span>$9.700</span>
+                <span class="menu-item__price-item"><span>Doble</span>$13.200</span>
+                <span class="menu-item__price-item"><span>Triple</span>$16.700</span>
+              </div>
+              <a class="menu-item__link js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero pedir una LA CLÁSICA.">
+                PEDIR ESTA
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- ITEM 05 -->
+          <article class="menu-item">
+            <div class="menu-item__media">
+              <img
+                src="assets/img/diavola.jpeg"
+                alt="Burger Diavola de Marea Burgers"
+                class="menu-item__img"
+                loading="lazy"
+                decoding="async"
+                width="900"
+                height="1100">
+              <span class="menu-item__tag">05</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top">
+                <h3 class="menu-item__name">DIAVOLA</h3>
+              </div>
+              <p class="menu-item__desc">Blend de 110 g, triple cheddar, mermelada de panceta, jalapeños y habaneros encurtidos, mayo de ajo ahumado, pan de batata.</p>
+              <div class="menu-item__prices" aria-label="Precios Diavola">
+                <span class="menu-item__price-item"><span>Simple</span>$11.000</span>
+                <span class="menu-item__price-item"><span>Doble</span>$14.500</span>
+                <span class="menu-item__price-item"><span>Triple</span>$18.000</span>
+              </div>
+              <a class="menu-item__link js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero pedir una DIAVOLA.">
+                PEDIR ESTA
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="menu-footer__note menu-footer__note--guarnicion">Todas las hamburguesas incluyen guarnición de papas.</p>
+
+        <div class="menu-extras" aria-label="Extras">
+          <p class="menu-extras__title">EXTRAS</p>
+          <div class="menu-extras__list">
+            <p class="menu-extras__item">Huevo a la plancha <span>$1.000</span></p>
+            <p class="menu-extras__item">Cheddar <span>$1.000</span></p>
+            <p class="menu-extras__item">Panceta <span>$1.500</span></p>
+            <p class="menu-extras__item">Medallón NOTCO <span>$2.500</span></p>
+          </div>
+        </div>
+
+        <div class="menu-footer">
+          <p class="menu-footer__note">* Consultá por stock y disponibilidad.</p>
+          <a class="btn btn--primary js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero consultar el menú y hacer un pedido.">
+            CONSULTAR MENÚ COMPLETO
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BURGER DE LA SEMANA ==================== -->
+    <section class="section section--special" id="especial-semana" aria-labelledby="especial-title" style="display: none;" hidden>
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div class="section__head-left">
+            <p class="eyebrow">
+              <span class="eyebrow__line"></span>
+              <span class="eyebrow__text">03 / ESPECIAL</span>
+            </p>
+            <h2 class="section__title" id="especial-title">BURGER<br><span class="text-outline">DE LA SEMANA</span></h2>
+          </div>
+          <div class="section__head-right">
+            <p class="section__lead">
+              Una edición limitada, por pocos días.<br>
+              <span class="text-muted">Cuando se va, se va.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="special-feature">
+          <article class="promo-card promo-card--featured special-card">
+            <div class="promo-card__media" aria-hidden="true">
+              <img
+                src="assets/img/especial-semana.jpg"
+                alt="Burger de la semana La Sacra de Marea Burgers"
+                class="promo-card__img"
+                data-especial-imagen
+                loading="lazy"
+                decoding="async"
+                width="1400"
+                height="1000"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1400&q=80';">
+              <div class="promo-card__overlay"></div>
+            </div>
+            <div class="promo-card__content">
+              <p class="promo-card__label">ESPECIAL DE LA SEMANA</p>
+              <h3 class="promo-card__title" data-especial-nombre>LA SACRA</h3>
+              <p class="promo-card__hook" data-especial-gancho>Dulce, salada y sin pedir permiso.</p>
+              <p class="promo-card__desc" data-especial-descripcion>Blend de 110 g, triple cheddar, cebolla caramelizada, panceta crispy y salsa mil islas. En pan de sacramento pintado con almíbar.</p>
+              <div class="promo-card__bottom">
+                <div class="menu-item__prices promo-card__prices" data-especial-precios aria-label="Precios burger de la semana">
+                  <span class="menu-item__price-item"><span>Simple</span>$11.000</span>
+                  <span class="menu-item__price-item"><span>Doble</span>$14.000</span>
+                </div>
+                <a class="btn btn--primary js-whatsapp-link" data-especial-cta href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola! Quiero La Sacra, la burger de la semana">
+                  LA QUIERO
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROMOCIONES ==================== -->
+    <!-- Sección oculta temporalmente (lista para reactivar): quitar hidden y style="display:none" y mostrar el enlace del nav -->
+    <section class="section section--promos" id="promociones" aria-labelledby="promos-title" style="display: none;" hidden>
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div class="section__head-left">
+            <p class="eyebrow">
+              <span class="eyebrow__line"></span>
+              <span class="eyebrow__text">03 / PROMOCIONES</span>
+            </p>
+            <h2 class="section__title" id="promos-title">PROMOS<br><span class="text-outline">DE CALLE</span></h2>
+          </div>
+          <div class="section__head-right">
+            <p class="section__lead">
+              Ofertas para resolverla en serio.<br>
+              <span class="text-muted">Consultá disponibilidad por WhatsApp.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="promos-grid">
+          <article class="promo-card promo-card--featured">
+            <div class="promo-card__media" aria-hidden="true">
+              <img
+                src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=1400&q=80"
+                alt=""
+                class="promo-card__img"
+                loading="lazy"
+                decoding="async"
+                width="1400"
+                height="1000">
+              <div class="promo-card__overlay"></div>
+            </div>
+            <div class="promo-card__content">
+              <p class="promo-card__label">PROMO DESTACADA</p>
+              <h3 class="promo-card__title">NOMBRE DE<br>LA PROMO</h3>
+              <p class="promo-card__desc">Descripción de la promoción a confirmar. Detalle de lo que incluye y condiciones.</p>
+              <div class="promo-card__bottom">
+                <span class="promo-card__price">PRECIO A CONFIRMAR</span>
+                <a class="btn btn--primary js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero consultar por la promo destacada.">
+                  QUIERO ESTA PROMO
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="promo-card promo-card--simple">
+            <div class="promo-card__inner">
+              <div class="promo-card__toprow">
+                <p class="promo-card__label">PROMO 02</p>
+                <span class="promo-card__index">/ 02</span>
+              </div>
+              <h3 class="promo-card__title promo-card__title--sm">NOMBRE DE<br>LA PROMO</h3>
+              <p class="promo-card__desc">Descripción breve de la promoción. Detalle a confirmar.</p>
+              <div class="promo-card__bottom promo-card__bottom--stack">
+                <span class="promo-card__price">PRECIO A CONFIRMAR</span>
+                <a class="btn btn--outline js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero consultar por la promo 02.">
+                  CONSULTAR
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="promo-card promo-card--simple">
+            <div class="promo-card__inner">
+              <div class="promo-card__toprow">
+                <p class="promo-card__label">PROMO 03</p>
+                <span class="promo-card__index">/ 03</span>
+              </div>
+              <h3 class="promo-card__title promo-card__title--sm">NOMBRE DE<br>LA PROMO</h3>
+              <p class="promo-card__desc">Descripción breve de la promoción. Detalle a confirmar.</p>
+              <div class="promo-card__bottom promo-card__bottom--stack">
+                <span class="promo-card__price">PRECIO A CONFIRMAR</span>
+                <a class="btn btn--outline js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero consultar por la promo 03.">
+                  CONSULTAR
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== CTA BANNER ==================== -->
+    <section class="cta-banner" aria-label="Pedido por WhatsApp">
+      <div class="cta-banner__media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1596662951482-0c4ba74a6df6?auto=format&fit=crop&w=1600&q=80"
+          alt=""
+          class="cta-banner__img"
+          loading="lazy"
+          decoding="async"
+          width="1600"
+          height="900">
+        <div class="cta-banner__overlay"></div>
+      </div>
+      <div class="container cta-banner__content">
+        <p class="eyebrow eyebrow--center">
+          <span class="eyebrow__line"></span>
+          <span class="eyebrow__text">PEDIDO DIRECTO</span>
+          <span class="eyebrow__line"></span>
+        </p>
+        <h2 class="cta-banner__title">¿QUÉ ESTÁS<br><span class="text-outline">ESPERANDO?</span></h2>
+        <p class="cta-banner__text">Armá tu pedido y escribinos. Sin vueltas.</p>
+        <a class="btn btn--primary btn--lg js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero hacer un pedido.">
+          <span class="btn__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" focusable="false">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+          </span>
+          ABRIR WHATSAPP
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACTO ==================== -->
+    <section class="section section--contact" id="contacto" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="section__head">
+          <div class="section__head-left">
+            <p class="eyebrow">
+              <span class="eyebrow__line"></span>
+              <span class="eyebrow__text">04 / CONTACTO</span>
+            </p>
+            <h2 class="section__title" id="contacto-title">HABLEMOS<br><span class="text-outline">AHORA</span></h2>
+          </div>
+          <div class="section__head-right">
+            <p class="section__lead">
+              Pedidos y consultas por WhatsApp.<br>
+              <span class="text-muted">Mar del Plata, Argentina.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-panel contact-panel--main">
+            <p class="contact-panel__label">CANAL DIRECTO</p>
+            <p class="contact-panel__big">WHATSAPP</p>
+            <p class="contact-panel__note">Número: 223 517 2478</p>
+            <p class="contact-panel__text">
+              Hacé tu pedido directo. Respondemos por WhatsApp para tomar tu orden y coordinar la entrega/retiro.
+            </p>
+            <a class="btn btn--primary btn--lg js-whatsapp-link contact-panel__cta" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero hacer una consulta.">
+              <span class="btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" focusable="false">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+              </span>
+              ESCRIBIR POR WHATSAPP
+            </a>
+          </div>
+
+          <div class="contact-panel contact-panel--details">
+            <div class="contact-detail">
+              <p class="contact-detail__label">UBICACIÓN</p>
+              <p class="contact-detail__value">Mar del Plata, Buenos Aires</p>
+              <p class="contact-detail__sub">Argentina</p>
+            </div>
+            <div class="contact-detail">
+              <p class="contact-detail__label">ZONA DE ENVÍOS</p>
+              <p class="contact-detail__value">Envíos gratis dentro de</p>
+              <p class="contact-detail__sub">San Juan / Buenos Aires / Av. Luro / Alvarado</p>
+            </div>
+            <div class="contact-detail">
+              <p class="contact-detail__label">HORARIOS</p>
+              <p class="contact-detail__value">Todos los días de 19:00 a 23:30</p>
+              <p class="contact-detail__sub">Consultá disponibilidad por WhatsApp</p>
+            </div>
+            <div class="contact-detail">
+              <p class="contact-detail__label">REDES</p>
+              <p class="contact-detail__value">
+                <a class="social-link js-instagram-link" href="https://www.instagram.com/mareaburgers/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Marea Burgers">
+                  <svg class="social-link__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                    <circle cx="12" cy="12" r="4.2"></circle>
+                    <circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"></circle>
+                  </svg>
+                  <span>@mareaburgers</span>
+                </a>
+              </p>
+              <p class="contact-detail__sub">Instagram</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">MAREA<span>BURGERS</span></p>
+        <p class="footer__tag">SMASH BURGER — MAR DEL PLATA</p>
+      </div>
+      <div class="footer__meta">
+        <p class="footer__copy">&copy; <span id="current-year"></span> Marea Burgers. Todos los derechos reservados.</p>
+        <a class="footer__social js-instagram-link" href="https://www.instagram.com/mareaburgers/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Marea Burgers">
+          <svg class="footer__social-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"></circle>
+          </svg>
+          <span>@mareaburgers</span>
+        </a>
+        <a class="footer__top" href="#inicio">VOLVER ARRIBA &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP CTA ==================== -->
+  <div class="wa-widget" id="wa-widget">
+    <a class="wa-widget__cat js-whatsapp-link" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero hacer un pedido." aria-label="Pedir por WhatsApp">
+      <span class="wa-widget__bubble" id="wa-bubble" role="status" aria-hidden="true">
+        <span class="wa-widget__bubble-text">¿HAMBRE? PEDÍ ACÁ</span>
+      </span>
+      <img src="assets/img/mascota-hero-sticker.png" alt="" class="wa-widget__cat-img" width="220" height="260" decoding="async">
+    </a>
+
+    <a class="wa-float js-whatsapp-link" id="wa-float-btn" href="https://wa.me/5492235172478" target="_blank" rel="noopener noreferrer" data-wa-message="Hola Marea Burgers, quiero hacer un pedido." aria-label="Pedir por WhatsApp">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true" focusable="false">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+      </svg>
+      <span class="wa-float__label">PEDIR</span>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
